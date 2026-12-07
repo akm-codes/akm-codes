@@ -17,8 +17,8 @@ I build backend applications with Java and Spring Boot. I'm open to entry-level 
 </table>
 
 ## 🛠 Tech Stack
-- **Language:** Java
-- **Framework:** Spring Boot, Hibernate/JPA
+- **Language:** Java , Python
+- **Framework:** Spring Boot, Hibernate/JPA , Django
 - **Database:** MySQL
 - **Tools:** Git, GitHub, Postman, Docker (learning)
 - **Core:** DSA, OOP, REST API design
