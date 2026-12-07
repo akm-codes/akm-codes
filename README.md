@@ -36,10 +36,5 @@ I build backend applications with Java and Spring Boot. I'm open to entry-level 
 - Building [current project]
 
 ## 📫 Connect
-- LinkedIn: [your LinkedIn link]
-- Email: [your email]
-- Building [current project]
-
-## 📫 Connect
-- LinkedIn: [www.linkedin.com/in/ankit-mishra-75854b424]
-- Email: [mishraankit652@gmail.com]
+- LinkedIn: www.linkedin.com/in/ankit-mishra-75854b424
+- Email: mishraankit652@gmail.com
